@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vishal Kumar - Digital Marketing & AI Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      --main-color: #0984e3;
+      --accent-color: #6c5ce7;
+      --bg-color: #f9fafb;
+      --text-color: #222;
+      --card-bg: #fff;
+      --shadow: 0 3px 10px rgba(0,0,0,0.08);
+    }
+    body {
+      font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+      background: var(--bg-color);
+      color: var(--text-color);
+      margin: 0;
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(90deg, var(--main-color), var(--accent-color));
+      color: #fff;
+      padding: 40px 20px 30px 20px;
+      text-align: center;
+    }
+    header img {
+      border-radius: 50%;
+      width: 120px;
+      height: 120px;
+      border: 4px solid #fff;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 4px 0;
+      font-size: 2.3rem;
+      font-weight: bold;
+    }
+    h3 {
+      margin-top: 4px;
+      font-weight: 400;
+      color: #f1f2f6;
+    }
+    .container {
+      max-width: 1050px;
+      margin: 30px auto;
+      padding: 0 18px 60px 18px;
+    }
+    section {
+      background: var(--card-bg);
+      margin-bottom: 26px;
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      padding: 28px;
+      animation: fadeIn 0.9s;
+    }
+    @keyframes fadeIn { from {opacity: 0; transform: translateY(20px);} to {opacity:1; transform:none;} }
+    .skills-list, .achievements-list {
+      display: flex; flex-wrap: wrap; gap: 16px; margin: 0; padding: 0; list-style: none;
+    }
+    .skills-list li, .achievements-list li {
+      background: #f1f2f6;
+      border-radius: 20px;
+      padding: 10px 22px;
+      font-weight: 500;
+      color: var(--accent-color);
+      font-size: 1rem;
+    }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+    .project-card {
+      background: #fafbfc;
+      border-radius: 9px;
+      box-shadow: 0 0 13px #dfe6e9;
+      padding: 20px;
+      transition: transform .2s;
+    }
+    .project-card:hover { transform: translateY(-9px) scale(1.04);}
+    .project-title { color: var(--main-color); font-size: 1.16rem; font-weight: bold;}
+    .btn-accent {
+      background: var(--main-color);
+      color: #fff;
+      border: none;
+      border-radius: 24px;
+      padding: 10px 28px;
+      font-size: 1.1rem;
+      margin-top: 26px;
+      cursor: pointer;
+      box-shadow: 0 2px 14px #0984e31a;
+      transition: background 0.2s;
+    }
+    .btn-accent:hover { background: var(--accent-color);}
+    @media (max-width: 740px) {
+      .container, section { padding: 16px;}
+      header { padding: 25px 10px 20px 10px; }
+      .project-title { font-size: 1.05rem;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="your-photo.jpg" alt="Vishal Kumar Photo" />
+    <h1>Vishal Kumar</h1>
+    <h3>BBA Graduate in Marketing & Digital Marketing Specialist</h3>
+    <p style="margin-top:12px;line-height:1.45;">
+      Creative, analytical, and tech-driven <strong>marketing professional</strong> specializing in <strong>Digital Marketing, AI, and Data Analytics</strong>.<br>
+      Passionate about leveraging emerging technologies and creative strategy for impactful marketing growth.
+    </p>
+    <div style="margin:18px 0 0 0;">
+      <a href="mailto:your.email@example.com" class="btn-accent">Contact Me</a>
+      <a href="https://www.linkedin.com/in/connectvishalkumar1/" class="btn-accent" style="margin-left:12px;background:var(--accent-color);">LinkedIn</a>
+    </div>
+  </header>
+  
+  <div class="container">
+    <!-- About Section -->
+    <section>
+      <h2>About Me</h2>
+      <p>
+        I'm a recent BBA graduate from Sarala Birla University, specializing in <b>Marketing</b>, and certified in <b>Digital Marketing</b> and <b>Generative AI</b> (upGrad/Microsoft). My expertise encompasses creative campaign strategy, content optimization, marketing analytics, and AI-powered solutions. I excel at bringing a data-driven, design-focused approach to every project.
+      </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section>
+      <h2>My Skills</h2>
+      <ul class="skills-list">
+        <li>Digital Marketing</li>
+        <li>Social Media Strategy</li>
+        <li>SEO & SEM</li>
+        <li>Google Analytics</li>
+        <li>Content Creation & Copywriting</li>
+        <li>AI Tools (Generative AI, Prompt Engineering)</li>
+        <li>Brand Development</li>
+        <li>Marketing Analytics</li>
+        <li>Teamwork & Communication</li>
+        <li>Creative Problem Solving</li>
+      </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section>
+      <h2>Projects & Achievements</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-title">Digital Marketing Project: Social Media Strategy & Analytics</div>
+          <p>
+            Developed and executed an end-to-end social media marketing campaign as part of my BBA coursework. Utilized analytics tools to optimize performance, increase engagement, and report results with real-world business insights.
+          </p>
+          <div><b>Tools:</b> Google Analytics, SEO Tools, Meta/Facebook Business Suite</div>
+        </div>
+        <!-- Add more project cards as you build new projects! -->
+      </div>
+      <button class="btn-accent" onclick="alert('Coming soon: upload feature!')">Upload New Project</button>
+    </section>
+
+    <!-- Achievements Section -->
+    <section>
+      <h2>Certifications & Achievements</h2>
+      <ul class="achievements-list">
+        <li>Generative AI Foundations (upGrad & Microsoft, 2025)</li>
+        <li>Digital Marketing Course (Internshala, 2024)</li>
+        <li>Advance Excel Certification (2024)</li>
+        <li>Foundations of Cybersecurity (Google, 2024)</li>
+        <!-- Add more as needed -->
+      </ul>
+    </section>
+    
+    <!-- Education Section -->
+    <section>
+      <h2>Education</h2>
+      <p>
+        <strong>Bachelor of Business Administration (BBA), Marketing</strong><br>
+        Sarala Birla University – SBU, Ranchi (2022–2025)<br>
+        Activities: Marketing Club, Digital Marketing Workshops, Case Competitions
+      </p>
+    </section>
+
+    <!-- Contact & Socials Section -->
+    <section>
+      <h2>Let's Connect</h2>
+      <form onsubmit="alert('Form submission coming soon!'); return false;">
+        <label>Name: <input type="text" required /></label><br><br>
+        <label>Email: <input type="email" required /></label><br><br>
+        <label>Message: <br><textarea rows="3" required></textarea></label><br><br>
+        <button class="btn-accent">Send Message</button>
+      </form>
+    </section>
+  </div>
+</body>
+</html>
